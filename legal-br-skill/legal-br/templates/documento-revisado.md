@@ -27,6 +27,8 @@ Três a cinco linhas: o que é o documento, em que estado chegou e qual a recome
 | Risco baixo | [N] |
 | Pendências de validação | [N] |
 
+> Preencha esta tabela **por último**, contando as classificações já fechadas da seção 3. Ela fica no topo e a análise que a alimenta vem depois, então quem preenche na ordem de leitura erra a contagem. É o erro que mais se repete aqui.
+
 ## 2. Contexto e premissas
 
 **Fatos confirmados** - o que veio do documento ou foi informado.
@@ -36,6 +38,14 @@ Três a cinco linhas: o que é o documento, em que estado chegou e qual a recome
 **Hipóteses de trabalho** - o que foi assumido por ausência de informação. Se alguma estiver errada, a análise muda.
 
 - [HIPÓTESE]
+
+**Premissas de incidência** - os fatos que acionam cada corpo de norma usado na análise. Declare uma vez aqui, com o fundamento e o motivo, e não repita em cada cláusula.
+
+| Premissa | O que aciona | Por que alcança este caso |
+|---|---|---|
+| [Ex.: há relação de consumo] | [Ex.: CDC inteiro] | [Quem é fornecedor e quem é destinatário final, nos termos dos arts. 2º e 3º] |
+
+Premissa que não se sustenta derruba tudo que se apoiava nela. Se o enquadramento for duvidoso, ele é a PENDÊNCIA DE VALIDAÇÃO, e a análise segue com a premissa declarada como hipótese.
 
 ## 3. Análise cláusula a cláusula
 
@@ -60,7 +70,10 @@ Repita o bloco abaixo para cada cláusula. Cláusula sem problema também entra,
 - Norma: [LEI, ARTIGO]
 - Verificado em: `fontes/[CAMINHO]` ou [URL OFICIAL]
 - Data da verificação: [AAAA-MM-DD]
+- Incidência: [por que esta norma alcança estes fatos; "premissa [qual] da seção 2" basta quando o artigo não tem escopo próprio]
 - Transcrição: > [TEXTO LEGAL LITERAL]
+
+> A linha de incidência vira obrigatória, com a cláusula de escopo transcrita junto, quando o artigo ou o vizinho contém "para os fins desta Lei", "consideram-se", "aplica-se a", "desde que", ou um parágrafo que restringe o caput. Sem ela, os outros três elementos provam que a norma existe e nenhum prova que ela alcança o caso.
 
 **Redação proposta**
 
