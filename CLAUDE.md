@@ -322,7 +322,7 @@ A última coleta era de 21/08/2026. O `VERIFICAR-FONTES` rodado contra ela acuso
 
 Resultado final: 39 fontes, 37 em dia e 2 inacessíveis.
 
-O repositório também passou a ter os ganchos versionados em `.githooks/` (crédito de IA, linha de autoria, segredo, commit no main e envio ao GitHub).
+O repositório também passou a ter os ganchos versionados em `.githooks/` (crédito de IA, linha de autoria, segredo, commit no main e envio ao GitHub). Ao clonar, ligue com `git config core.hooksPath .githooks`.
 
 ## Pendências conhecidas
 
@@ -331,5 +331,6 @@ O repositório também passou a ter os ganchos versionados em `.githooks/` (cré
 - [ ] **Acessibilidade digital** (LBI, Lei 13.146/2015) fora do escopo atual.
 - [ ] `SKILL.md` foi a 577 linhas com a regra de incidência e a seção dos dois erros. Duplica parte das `references/` e custa contexto em toda invocação. Enxugar movendo as listas longas ficou mais urgente, não menos.
 - [ ] **Resoluções CD/ANPD nº 15/2024 e 18/2024** sem endereço oficial que funcione desde 22/12/2026. Achar o novo caminho do DOU e trocar no catálogo.
-- [ ] **Resoluções CD/ANPD nº 30 e 31, de dezembro de 2025**, já listadas pela ANPD e ainda fora do catálogo.
+- [ ] **Resolução CD/ANPD nº 32/2026** (União Europeia como adequada para transferência internacional) saiu da página de regulamentações da ANPD entre 21/08 e 22/12/2026. Conferir se foi revogada ou só movida, e decidir se entra no catálogo junto com a Resolução CD/ANPD nº 30/2025 (mapa de temas prioritários), que segue vigente.
+- [ ] **Markdown das dez normas novas e `ULTIMA-ATUALIZACAO.txt`** fora do PR #1: a trava de texto global recusa a marca BOM que o PowerShell 5.1 grava e o texto literal das normas do CFC. Entram depois que a trava cobrir `legal-br-skill/legal-br/fontes-md/`. Vale também gravar sem BOM no atualizador e no conversor.
 - [ ] Nenhum teste da suíte foi executado às cegas por terceiro. Autor e corretor foram o mesmo agente, o que mede mecânica e não descoberta.

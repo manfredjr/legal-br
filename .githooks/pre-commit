@@ -7,6 +7,9 @@ if [ "$ramo" = "main" ] || [ "$ramo" = "master" ]; then
   echo "COMMIT RECUSADO: nada entra direto no ramo principal. Crie um ramo mt/ e abra um PR." >&2
   exit 1
 fi
+if [ ! -d "$global" ]; then
+  echo "AVISO: trava global $global ausente nesta maquina; segredo e texto nao foram conferidos." >&2
+fi
 [ -f "$global/verificar-segredos.sh" ] && { sh "$global/verificar-segredos.sh" || exit 1; }
 if [ -f "$global/verificar-texto.py" ] && command -v python >/dev/null 2>&1; then
   python -I -X utf8 "$global/verificar-texto.py" staged || exit 1

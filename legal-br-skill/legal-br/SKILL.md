@@ -152,7 +152,7 @@ A biblioteca existe em duas formas:
 
 O markdown é derivado e passou por verificação automática de perda: contagem de artigos, parágrafos, revogações e notas de redação tem que bater com o original. Ainda assim, é conversão. Se as duas formas divergirem, vale o original.
 
-Norma que aparece em `fontes/` mas não em `fontes-md/` reprovou na verificação de propósito. Use o original.
+Norma que aparece em `fontes/` mas não em `fontes-md/` reprovou na verificação de propósito. Use o original. Exceção temporária: as dez normas incluídas em 22/12/2026 (arquivos 12 a 17 de `fontes/leis/` e a pasta `fontes/cfc/`) ainda não têm o markdown versionado, por causa da trava de texto do repositório, e não por reprovação. Leia o original delas.
 
 Ordem de consulta:
 

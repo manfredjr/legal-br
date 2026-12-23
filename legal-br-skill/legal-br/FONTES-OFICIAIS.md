@@ -78,7 +78,7 @@ Depois da atualização, o verificador deu 37 em dia e 2 inacessíveis, de 39 fo
 - Prioridade: **essencial**
 - Fonte oficial: https://www.planalto.gov.br/ccivil_03/leis/l8069.htm
 - Conferido em: 2026-12-22
-- Situação: Mudou desde a cópia de 21/08/2026: arts. 4º, 54, 56 e 57 com redação da Lei nº 15.555/2026, além de referências às Leis nº 15.512/2026 e 15.556/2026.
+- Situação: Mudou desde a cópia de 21/08/2026: art. 4º com redação da Lei nº 15.512/2026; arts. 54, 56 e 57 com redação da Lei nº 15.555/2026; e o cabeçalho passou a trazer "Vide Lei nº 15.556, de 2026".
 
 ### Lei Geral do Esporte - Lei nº 14.597/2023
 - Arquivo local: `fontes/leis/09-lei-geral-esporte-14597-2023.html`
@@ -238,7 +238,7 @@ Depois da atualização, o verificador deu 37 em dia e 2 inacessíveis, de 39 fo
 - Prioridade: **essencial-dinamica**
 - Fonte oficial: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd
 - Conferido em: 2026-12-22
-- Situação: Página de listagem. Mudou desde 21/08/2026; ela já lista as Resoluções CD/ANPD nº 30 e 31, de dezembro de 2025, que não estão neste catálogo.
+- Situação: Página de listagem. Mudou desde 21/08/2026: entraram as Resoluções CD/ANPD nº 37 e 38, de 21/12/2026 (agenda regulatória 2027-2028 e agenda de avaliação de resultado 2027-2030); a Resolução nº 23/2024 e a Resolução CD/ANPD nº 31/2025, que tratavam da agenda 2025-2026, passaram a "Revogada"; a Resolução CD/ANPD nº 32/2026 (União Europeia como adequada para transferência internacional) saiu da listagem; e o órgão aparece como "Agência Nacional de Proteção de Dados". A saída da 32 toca a Resolução nº 19/2024 deste catálogo e precisa ser conferida antes de citar adequação da União Europeia.
 
 ### Resolução CD/ANPD nº 2/2022 - agentes de tratamento de pequeno porte
 - Arquivo local: `fontes/anpd/39-resolucao-anpd-2-2022-pequeno-porte.html`
