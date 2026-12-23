@@ -13,20 +13,28 @@ Centrais de Conteúdo
 Materiais Educativos e Publicações
 
 Materiais Educativos e Publicações
+
 Materiais Educativos e Publicações
 Nesta seção são apresentados Guias e outros instrumentos orientativos produzidos pela Autoridade e aprovados pelo Conselho Diretor ao longo dos anos, com ou sem a participação de outras instituições.
+
 GUIAS ORIENTATIVOS
 
 Guia Orientativo
-Atuação do encarregado pelo tratamento de dados pessoais
+Mecanismos de aferição de idade
+
+Guia Orientativo
+Fornecedores de produtos ou serviços de tecnologia da informação
+
+Guia Orientativo
+Atuação do Encarregado pelo Tratamento de Dados Pessoais
 
 Guia Orientativo
 Hipóteses legais de tratamento de dados pessoais - Legítimo Interesse
 
-Guia orientativo
+Guia Orientativo
 Tratamento de dados pessoais para fins acadêmicos e para a realização de estudos e pesquisas
 
-Guia orientativo
+Guia Orientativo
 Tratamento de dados pessoais pelo Poder Público
 
 Guia Orientativo
@@ -47,10 +55,10 @@ Aplicação da Lei Geral de Proteção de Dados Pessoais (LGPD) por agentes de t
 INTRUMENTOS ORIENTATIVOS ELABORADOS EM PARCERIAS COM OUTRAS INSTITUIÇÕES
 
 Guia Orientativo
-Como proteger seus dados pessoais - versão em espanhol
+Como proteger seus dados pessoais - versão em português
 
 Guia Orientativo
-Como proteger seus dados pessoais - versão em português
+Como proteger seus dados pessoais - versão em espanhol
 
 Guia Orientativo
 Como proteger seus dados pessoais - versão em inglês
@@ -60,6 +68,9 @@ Proteção de Dados
 
 Fascículo
 Vazamento de Dados
+
+Guia
+Guia de Transparência e Proteção de Dados Pessoais
 
 PERIÓDICOS
 
@@ -84,6 +95,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -91,7 +103,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -123,7 +135,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco

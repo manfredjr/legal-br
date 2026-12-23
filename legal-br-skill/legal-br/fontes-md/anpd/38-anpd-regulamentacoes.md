@@ -16,18 +16,19 @@ Regulamentações da ANPD
 
 Regulamentações da ANPD
 Regulamentações da ANPD
-Nesta seção estão dispostas as regulamentações emitidas pela Autoridade Nacional de Proteção de Dados.
+Nesta seção estão dispostas as regulamentações emitidas pela Agência Nacional de Proteção de Dados.
 RESOLUÇÕES
 
 RESOLUÇÕESAto
 Ementa
 Status Atual
 
-Resolução CD/ANPD nº 32, de 26 de janeiro de 2026
+Resolução CD/ANPD nº 38, de 21 de dezembro de 2026
+Aprova a Agenda de Avaliação de Resultado Regulatório para o período 2027-2030.
+Vigente
 
-Dispõe sobre o reconhecimento da União Europeia como organismo internacional com grau de proteção de dados pessoais adequado ao previsto na Lei nº 13.709, de 14 de agosto de 2018, para fins de transferência internacional de dados.
-Conheça também, sua versão em língua inglesa, clicando aqui e sua versão em língua espanhola, clicando aqui.
-
+Resolução CD/ANPD nº 37, de 21 de dezembro de 2026
+Aprova a Agenda Regulatória da Agência Nacional de Proteção de Dados (ANPD) para o biênio 2027-2028.
 Vigente
 
 Resolução CD/ANPD nº 31, de 22 de dezembro de 2025
@@ -35,7 +36,7 @@ Resolução CD/ANPD nº 31, de 22 de dezembro de 2025
 Altera a Agenda Regulatória para o biênio 2025-2026.
 Conheça também, sua versão em língua inglesa, clicando aqui e em língua espanhola clicando aqui.
 
-Vigente
+Revogada
 
 Resolução CD/ANPD nº 30, de 23 de dezembro de 2025
 
@@ -49,7 +50,7 @@ Resolução nº 23, de 9 de dezembro de 2024
 Aprova a Agenda Regulatória para o biênio 2025-2026.
 Conheça também, sua versão em língua inglesa, clicando aqui e sua versão em língua espanhola, clicando aqui.
 
-Vigente com as alterações da Resolução CD/ANPD nº 31, de 22 de dezembro de 2025
+Revogada
 
 Resolução CD/ANPD nº 19, de 23 de agosto de 2024
 Aprova o Regulamento de Transferência Internacional de Dados e o conteúdo das cláusulas-padrão contratuais. Acesse aqui o processo completo parte 1, parte 2, parte 3 e, parte 4.
@@ -91,7 +92,6 @@ Vigente com alterações pela Resolução CD/ANPD nº 15, de 24 de abril de 2024
 
 Resolução CD/ANPD nº 1, de 28 de outubro de 2021
 Aprova o Regulamento do Processo de Fiscalização e do Processo Administrativo Sancionador no âmbito da Autoridade Nacional de Proteção de Dados. Acesse aqui o processo completo.
-
 Vigente com retificações pela Resolução CD/ANPD nº 4, de 24 de fevereiro de 2023
 
 Portarias
@@ -117,8 +117,7 @@ ENUNCIADOS
 ENUNCIADOSAto
 Status Atual
 
-Enunciado CD/ANPD nº 1, de 22 de maio de 2023- Acesse aqui o processo completo.
-
+Enunciado CD/ANPD nº 1, de 22 de maio de 2023 - Acesse aqui o processo completo.
 Vigente
 
 Links de compartilhamento em redes sociais
@@ -139,6 +138,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -146,7 +146,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -178,7 +178,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco

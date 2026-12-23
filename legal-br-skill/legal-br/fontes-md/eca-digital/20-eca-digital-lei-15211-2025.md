@@ -1160,10 +1160,23 @@ Os valores decorrentes das multas aplicadas com base nesta Lei serão
 destinados ao Fundo Nacional para a Criança e o Adolescente, instituído pela
 Lei nº 8.242, de 12 de outubro de 1991, pelo prazo de cinco anos, a serem
 utilizados necessariamente em políticas e projetos que tenham por objetivo a
-proteção de crianças e de adolescentes. ~~
+proteção de crianças e de adolescentes.
 (Incluído pela
-Medida provisória nº 1.318, de 2025)
-Vigência encerrada
+Medida provisória nº 1.318, de 2025) ~~
+~~
+Vigência encerrada~~
+
+### Art. 36-A
+
+. Os valores decorrentes das multas
+aplicadas com base nesta Lei serão destinados, pelo prazo de 5 (cinco) anos,
+ao Fundo Nacional para a Criança e o Adolescente, instituído pela
+Lei nº 8.242, de 12 de outubro de 1991,
+e serão utilizados necessariamente em políticas e projetos que tenham por
+objetivo a proteção de crianças e de adolescentes.
+
+(Incluído pela Lei nº 15.504, de
+2026)
 
 ## CAPÍTULO XVI
 

@@ -25,7 +25,7 @@ legal-br/
   lib-fontes.ps1              funcoes comuns de download e hash
   lib-conversao.ps1           funcoes de conversao e verificacao de perda
   ATUALIZAR-FONTES.bat        atalho para rodar o atualizador
-  ATUALIZAR-FONTES.ps1        baixa e valida as 29 fontes oficiais
+  ATUALIZAR-FONTES.ps1        baixa e valida as 39 fontes oficiais
   VERIFICAR-FONTES.bat        atalho para rodar o verificador
   VERIFICAR-FONTES.ps1        compara cada fonte com o original, sem alterar nada
   VALIDAR-REVISAO.bat         atalho para rodar o validador de saida
@@ -37,17 +37,21 @@ legal-br/
   ULTIMA-ATUALIZACAO.txt      data da ultima coleta e contagem de falhas
   STATUS-FONTES.md            relatorio do verificador (gerado, fora do git)
 
-  fontes-md/                  a mesma biblioteca em markdown (3 MB, leitura)
-    leis/  eca-digital/  anpd/
+  fontes-md/                  a mesma biblioteca em markdown (4 MB, leitura)
+    leis/  eca-digital/  anpd/  cfc/
 
-  fontes/                     originais HTML e PDF (11 MB, evidencia)
-    leis/                     12 arquivos: Constituicao, Codigo Civil, CDC, LGPD,
+  fontes/                     originais HTML e PDF (15 MB, evidencia)
+    leis/                     18 arquivos: Constituicao, Codigo Civil, CDC, LGPD,
                               Marco Civil, Lei de Software, Direitos Autorais, ECA,
                               Lei Geral do Esporte, comercio eletronico,
-                              assinaturas eletronicas, ICP-Brasil
+                              assinaturas eletronicas, ICP-Brasil, CTN, CLT,
+                              FGTS, Lei 8.212/1991, Lei 13.874/2019 e
+                              Decreto 10.278/2020
     eca-digital/              4 arquivos: Lei 15.211/2025, Decreto 12.880/2026,
                               pagina da ANPD e orientacoes sobre afericao de idade
     anpd/                     13 arquivos: guias da ANPD (legitimo interesse, cookies,
                               agentes e encarregado, seguranca e ROPA para pequeno
                               porte) e Resolucoes CD/ANPD 2/2022, 15/2024, 18/2024
                               e 19/2024
+    cfc/                      4 arquivos: Resolucoes CFC 1.590/2020 e 1.703/2023,
+                              NBC PG 01 e ITG 2000 (R1)

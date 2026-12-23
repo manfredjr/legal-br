@@ -16,10 +16,12 @@ Regulamentações da ANPD
 Resolução CD/ANPD nº 19, de 23 de agosto de 2024
 
 Resolução CD/ANPD nº 19, de 23 de agosto de 2024
-Aprova o Regulamento de Transferência Internacional de Dados e o conteúdo das cláusulas-padrão contratuais.
-Publicado em 26/04/2024 08:49Modificado em 11/08/2026 13:01Compartilhe :
 
-RESOLUÇÃO CD/ANPD Nº 19, DE 23 DE AGOSTO DE 2024RESOLUÇÃO CD/ANPD Nº 19, DE 23 DE AGOSTO DE 2024
+Resolução CD/ANPD nº 19, de 23 de agosto de 2024
+Aprova o Regulamento de Transferência Internacional de Dados e o conteúdo das cláusulas-padrão contratuais.
+Publicado em 26/04/2024 08:49Modificado em 16/09/2026 15:37Compartilhe :
+
+Resolução CD/ANPD nº 19, de 23 de agosto de 2024RESOLUÇÃO CD/ANPD Nº 19, DE 23 DE AGOSTO DE 2024
 
 Aprova o Regulamento de Transferência Internacional de Dados e o conteúdo das cláusulas-padrão contratuais.
 
@@ -630,6 +632,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -637,7 +640,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -669,7 +672,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco
