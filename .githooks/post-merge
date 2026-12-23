@@ -1,0 +1,5 @@
+#!/bin/sh
+# Envia ao GitHub, na hora, o ramo atual (regra matriz 12). Ligar com: git config core.hooksPath .githooks
+ramo=$(git rev-parse --abbrev-ref HEAD)
+[ "$ramo" = "HEAD" ] && exit 0
+git push -q -u origin "$ramo" > /dev/null 2>&1 || echo "AVISO: o commit nao subiu para o GitHub. Envie a mao: git push -u origin $ramo"
