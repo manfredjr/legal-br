@@ -6,6 +6,12 @@ dados-empresa.md
 CONSULTA-ADVOGADO-*.md
 revisoes/
 
+# Excecao: o modelo da consulta nao e consulta. No Windows o git ignora
+# maiusculas (core.ignorecase), entao a regra acima tambem pegava o template e
+# ele nunca chegou a ser versionado: quem clonava recebia tres dos quatro
+# modelos. A negacao e pelo caminho exato, para nao reabrir a regra.
+!legal-br-skill/legal-br/templates/consulta-advogado-externo.md
+
 # Excecao: a suite de testes e ficticia e nao tem material de cliente.
 # As saidas sao a referencia de regressao. Sem elas os gabaritos nao servem
 # para nada, porque nao ha com o que comparar.
