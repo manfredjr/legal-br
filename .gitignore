@@ -20,6 +20,8 @@ entrada/
 *.pdf
 # Excecao: os guias da ANPD fazem parte da biblioteca e sao versionados.
 !legal-br-skill/legal-br/fontes/anpd/*.pdf
+# Excecao: as normas do CFC tambem sao biblioteca, publicadas so em PDF.
+!legal-br-skill/legal-br/fontes/cfc/*.pdf
 
 # Relatorio pontual do verificador: regenerado a cada execucao.
 # O CONTEUDO-SHA256.txt, esse sim, e versionado: e a impressao digital de referencia.

@@ -17,6 +17,12 @@ $Fontes = @(
     [PSCustomObject]@{ Titulo = 'Lei Geral do Esporte - Lei nº 14.597/2023'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14597.htm'; Caminho = 'fontes/leis/09-lei-geral-esporte-14597-2023.html' },
     [PSCustomObject]@{ Titulo = 'Assinaturas Eletrônicas - Lei nº 14.063/2020'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm'; Caminho = 'fontes/leis/10-assinaturas-eletronicas-14063-2020.html' },
     [PSCustomObject]@{ Titulo = 'ICP-Brasil - Medida Provisória nº 2.200-2/2001'; Url = 'https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm'; Caminho = 'fontes/leis/11-icp-brasil-mp-2200-2-2001.html' },
+    [PSCustomObject]@{ Titulo = 'Código Tributário Nacional - Lei nº 5.172/1966 (texto compilado)'; Url = 'https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm'; Caminho = 'fontes/leis/12-ctn-lei-5172-1966-compilado.html' },
+    [PSCustomObject]@{ Titulo = 'Consolidação das Leis do Trabalho - Decreto-Lei nº 5.452/1943 (texto compilado)'; Url = 'https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm'; Caminho = 'fontes/leis/13-clt-decreto-lei-5452-1943-compilado.html' },
+    [PSCustomObject]@{ Titulo = 'Fundo de Garantia do Tempo de Serviço - Lei nº 8.036/1990 (texto compilado)'; Url = 'https://www.planalto.gov.br/ccivil_03/leis/l8036compilada.htm'; Caminho = 'fontes/leis/14-fgts-lei-8036-1990-compilada.html' },
+    [PSCustomObject]@{ Titulo = 'Organização e custeio da Seguridade Social - Lei nº 8.212/1991 (texto compilado)'; Url = 'https://www.planalto.gov.br/ccivil_03/leis/l8212compilado.htm'; Caminho = 'fontes/leis/15-seguridade-social-lei-8212-1991-compilado.html' },
+    [PSCustomObject]@{ Titulo = 'Declaração de Direitos de Liberdade Econômica - Lei nº 13.874/2019'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm'; Caminho = 'fontes/leis/16-liberdade-economica-lei-13874-2019.html' },
+    [PSCustomObject]@{ Titulo = 'Digitalização de documentos - Decreto nº 10.278/2020'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10278.htm'; Caminho = 'fontes/leis/17-digitalizacao-documentos-decreto-10278-2020.html' },
     [PSCustomObject]@{ Titulo = 'ECA Digital - Lei nº 15.211/2025'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm'; Caminho = 'fontes/eca-digital/20-eca-digital-lei-15211-2025.html' },
     [PSCustomObject]@{ Titulo = 'Regulamentação do ECA Digital - Decreto nº 12.880/2026'; Url = 'https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm'; Caminho = 'fontes/eca-digital/21-eca-digital-decreto-12880-2026.html' },
     [PSCustomObject]@{ Titulo = 'ANPD - página oficial do ECA Digital'; Url = 'https://www.gov.br/anpd/pt-br/assuntos/eca-digital'; Caminho = 'fontes/eca-digital/22-anpd-eca-digital-pagina-atual.html' },
@@ -33,7 +39,11 @@ $Fontes = @(
     [PSCustomObject]@{ Titulo = 'Resolução CD/ANPD nº 2/2022 - agentes de tratamento de pequeno porte'; Url = 'https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022'; Caminho = 'fontes/anpd/39-resolucao-anpd-2-2022-pequeno-porte.html' },
     [PSCustomObject]@{ Titulo = 'Resolução CD/ANPD nº 18/2024 - atuação do encarregado (DOU)'; Url = 'https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074'; Caminho = 'fontes/anpd/40-resolucao-anpd-18-2024-encarregado.html' },
     [PSCustomObject]@{ Titulo = 'Resolução CD/ANPD nº 15/2024 - comunicação de incidente de segurança (DOU)'; Url = 'https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024'; Caminho = 'fontes/anpd/41-resolucao-anpd-15-2024-incidentes.html' },
-    [PSCustomObject]@{ Titulo = 'Resolução CD/ANPD nº 19/2024 - transferência internacional de dados'; Url = 'https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024'; Caminho = 'fontes/anpd/42-resolucao-anpd-19-2024-transferencia-internacional.html' }
+    [PSCustomObject]@{ Titulo = 'Resolução CD/ANPD nº 19/2024 - transferência internacional de dados'; Url = 'https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024'; Caminho = 'fontes/anpd/42-resolucao-anpd-19-2024-transferencia-internacional.html' },
+    [PSCustomObject]@{ Titulo = 'Resolução CFC nº 1.590/2020 - contrato de prestação de serviços contábeis'; Url = 'https://www1.cfc.org.br/sisweb/SRE/docs/RES_1590.pdf'; Caminho = 'fontes/cfc/50-resolucao-cfc-1590-2020-contrato-servicos-contabeis.pdf' },
+    [PSCustomObject]@{ Titulo = 'Resolução CFC nº 1.703/2023 - revoga o art. 11 da Resolução CFC nº 1.590/2020'; Url = 'https://www1.cfc.org.br/sisweb/SRE/docs/RES_1703.pdf'; Caminho = 'fontes/cfc/51-resolucao-cfc-1703-2023-revoga-art-11-res-1590.pdf' },
+    [PSCustomObject]@{ Titulo = 'NBC PG 01 - Código de Ética Profissional do Contador'; Url = 'https://www1.cfc.org.br/sisweb/SRE/docs/NBCPG01.pdf'; Caminho = 'fontes/cfc/52-nbc-pg-01-codigo-etica-profissional-contador.pdf' },
+    [PSCustomObject]@{ Titulo = 'ITG 2000 (R1) - Escrituração Contábil'; Url = 'https://www1.cfc.org.br/sisweb/SRE/docs/ITG2000(R1).pdf'; Caminho = 'fontes/cfc/53-itg-2000-r1-escrituracao-contabil.pdf' }
 )
 
 $headers = @{
@@ -43,6 +53,16 @@ $headers = @{
 
 # Funcoes comuns: validacao de download e hash de conteudo.
 . (Join-Path $Root 'lib-fontes.ps1')
+
+# Prioridade de cada arquivo, lida do catalogo. Pagina de listagem (dinamica)
+# nao precisa trazer artigo; norma precisa.
+$prioridades = @{}
+$catalogoPath = Join-Path $Root 'fontes-oficiais.json'
+if (Test-Path $catalogoPath) {
+    foreach ($c in (Get-Content $catalogoPath -Raw -Encoding UTF8 | ConvertFrom-Json)) {
+        $prioridades["fontes/$($c.categoria)/$($c.arquivo)"] = $c.prioridade
+    }
+}
 
 
 $sucesso = 0
@@ -63,7 +83,8 @@ foreach ($fonte in $Fontes) {
         # Baixa para arquivo temporario: uma falha nunca destroi a copia boa anterior.
         Invoke-WebRequest -Uri $fonte.Url -OutFile $temporario -Headers $headers -UseBasicParsing -MaximumRedirection 10 -ErrorAction Stop
 
-        $problema = Test-Download -Caminho $temporario
+        $ehNorma  = ($fonte.Caminho -match '\.html$') -and ($prioridades[$fonte.Caminho] -notlike '*dinamica')
+        $problema = Test-Download -Caminho $temporario -Nome $fonte.Caminho -ExigeArtigo:$ehNorma
         if ($problema) {
             Remove-Item $temporario -Force -ErrorAction SilentlyContinue
             Write-Host "INVALIDO -> $problema" -ForegroundColor Red

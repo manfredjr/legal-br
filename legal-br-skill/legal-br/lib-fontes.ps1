@@ -1,12 +1,17 @@
-# Legal BR - funcoes comuns aos scripts de fontes oficiais.
+﻿# Legal BR - funcoes comuns aos scripts de fontes oficiais.
 #
 # Carregado por ATUALIZAR-FONTES.ps1 e VERIFICAR-FONTES.ps1 via dot-source.
 # Manter aqui evita que as duas copias saiam do lugar com o tempo.
 
 # Valida o que foi baixado. Retorna $null se estiver OK, ou a descricao do problema.
 # O gov.br devolve paginas de erro com HTTP 200, entao ausencia de excecao nao basta.
+#
+# -ExigeArtigo: usado nas normas (nao nas paginas de listagem). O texto tem que
+# conter "Art. 1". Pega o portal que redireciona o endereco antigo para a pagina
+# inicial, com HTTP 200 e sem marcador de erro. Foi o que o DOU passou a fazer
+# com as Resolucoes CD/ANPD 15/2024 e 18/2024 (conferido em 22/12/2026).
 function Test-Download {
-    param([string]$Caminho, [string]$Nome)
+    param([string]$Caminho, [string]$Nome, [switch]$ExigeArtigo)
 
     if (-not $Nome) { $Nome = $Caminho }
     if (-not (Test-Path $Caminho)) { return 'arquivo nao foi criado' }
@@ -29,6 +34,9 @@ function Test-Download {
     $texto = Get-Content -Path $Caminho -Raw -ErrorAction SilentlyContinue
     foreach ($marcador in @('Estamos em manuten', 'class="error_container"', 'class="error_message"')) {
         if ($texto -like "*$marcador*") { return "pagina de erro do portal (marcador: $marcador)" }
+    }
+    if ($ExigeArtigo -and $texto -notmatch 'Art\.\s*1') {
+        return "a pagina nao traz o texto da norma (nao achou 'Art. 1'); provavel redirecionamento para outra pagina"
     }
     return $null
 }
