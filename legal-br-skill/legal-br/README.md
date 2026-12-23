@@ -5,7 +5,7 @@ Skill personalizada para apoio à análise jurídica brasileira, com uma cópia 
 ## O que vem no pacote
 
 - `SKILL.md`, `references/` e `templates/` - o roteiro de análise.
-- `fontes/` - biblioteca local com 29 fontes oficiais (~11 MB): leis do Planalto, guias e resoluções da ANPD, ECA Digital.
+- `fontes/` - biblioteca local com 39 fontes oficiais (~15 MB): leis do Planalto, guias e resoluções da ANPD, ECA Digital e normas do CFC.
 - `ATUALIZAR-FONTES.bat` - rebaixa e valida a biblioteca local.
 - `FONTES-OFICIAIS.md` - catálogo com o link oficial de cada arquivo.
 
@@ -61,7 +61,7 @@ O resultado deve ser `SEU_PROJETO\.claude\skills\legal-br\SKILL.md`.
 ATUALIZAR-FONTES.bat
 ```
 
-O script baixa as 29 fontes do Planalto, da ANPD e do Diário Oficial e **valida cada arquivo** antes de gravar: PDF precisa começar com `%PDF-`, HTML não pode ser página de erro do portal. O download vai para um arquivo temporário e só substitui o original depois de passar na validação - uma falha nunca destrói a cópia boa anterior.
+O script baixa as 39 fontes do Planalto, da ANPD, do Diário Oficial e do CFC e **valida cada arquivo** antes de gravar: PDF precisa começar com `%PDF-`, HTML não pode ser página de erro do portal, e página de norma precisa trazer o "Art. 1", o que pega o portal que redireciona o endereço antigo para a página inicial. O download vai para um arquivo temporário e só substitui o original depois de passar na validação - uma falha nunca destrói a cópia boa anterior.
 
 Ao final gera `ULTIMA-ATUALIZACAO.txt`, `CHECKSUMS-SHA256.txt` e, se algo falhar, `FALHAS-DOWNLOAD.txt`.
 

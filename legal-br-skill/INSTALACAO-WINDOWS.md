@@ -5,7 +5,7 @@
 1. Descompacte o ZIP.
 2. Execute `INSTALAR-LEGAL-BR.bat`.
 
-Ele copia a skill e a biblioteca local de fontes (~11 MB) para:
+Ele copia a skill e a biblioteca local de fontes (~15 MB) para:
 
 ```text
 %USERPROFILE%\.claude\skills\legal-br

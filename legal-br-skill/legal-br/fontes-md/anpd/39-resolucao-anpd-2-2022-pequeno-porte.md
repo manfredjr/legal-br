@@ -16,8 +16,10 @@ Regulamentações da ANPD
 Resolução CD/ANPD nº 2, de 27 de janeiro de 2022
 
 Resolução CD/ANPD nº 2, de 27 de janeiro de 2022
+
+Resolução CD/ANPD nº 2, de 27 de janeiro de 2022
 Aprova o Regulamento de aplicação da Lei nº 13.709, de 14 de agosto de 2018, Lei Geral de Proteção de Dados Pessoais (LGPD), para agentes de tratamento de pequeno porte.
-Publicado em 26/04/2024 08:49Modificado em 11/08/2026 12:44Compartilhe :
+Publicado em 26/04/2024 08:49Modificado em 16/09/2026 15:37Compartilhe :
 
 RESOLUÇÃO CD/ANPD Nº 2, DE 27 DE JANEIRO DE 2022RESOLUÇÃO CD/ANPD Nº 2, DE 27 DE JANEIRO DE 2022
 
@@ -207,6 +209,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -214,7 +217,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -246,7 +249,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco

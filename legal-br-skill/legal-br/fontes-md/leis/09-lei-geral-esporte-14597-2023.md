@@ -19,6 +19,8 @@ Mensagem
 de veto
 (Promulgação partes vetadas)
 
+(Vide Lei nº 15.522, de 2026)
+
 Institui a Lei Geral do Esporte.
 
 O PRESIDENTE DA REPÚBLICA
@@ -1287,13 +1289,26 @@ Vigência
 
 (VETADO).
 
+~~
 Art.
 37. O disposto nesta Subseção não se aplica à Sociedade Anônima do Futebol,
 regida exclusivamente pela
 Lei nº 14.193, de 6 de
 agosto de 2021.
 
-(Promulgação partes vetadas)
+(Promulgação partes vetadas)~~
+
+### Art. 37.
+
+O disposto nesta Subseção, salvo os
+compromissos e as obrigações constantes das alíneas a a h do inciso XIII
+do caput do art. 36 desta Lei, não se aplica à Sociedade Anônima do
+Futebol, regida exclusivamente pela
+
+Lei nº 14.193, de 6 de
+agosto de 2021.
+
+(Redação dada pela Lei nº 15.522, de 2026)
 
 Subseção III
 
@@ -3273,6 +3288,29 @@ técnicos expedidos pelos órgãos e pelas autoridades competentes pela
 vistoria das condições de segurança dos alojamentos que mantenha para
 atletas em formação.
 
+q)
+institua e mantenha programa contínuo de formação, orientação e suporte,
+destinado às atletas, aos atletas, aos membros da comissão técnica, às
+gestoras e aos gestores, que abranja o fortalecimento da condição feminina e
+a prevenção e o combate a todas as formas de violência contra a mulher no
+esporte, com foco na proteção de sua integridade física e psicológica;
+(Incluído pela Lei nº 15.522, de
+2026)
+
+r)
+adote protocolos para combater ativamente a discriminação, a intolerância e
+a violência contra as mulheres; e
+(Incluído pela Lei nº 15.522, de
+2026)
+
+s)
+disponibilize estrutura para que as atletas, em todas as idades do processo
+de formação, possam se desenvolver em igualdade de condições com os atletas
+da modalidade masculina, de modo a garantir o uso dos mesmos espaços,
+equipamentos e equipes de profissionais de suporte, ou equivalentes;
+(Incluído pela Lei nº 15.522, de
+2026)
+
 III
 - inscreva no Conselho Municipal dos Direitos da Criança e do Adolescente do
 Município em que estiver sediada o programa referido no inciso I, bem como
@@ -3280,6 +3318,11 @@ ateste perante esse conselho o cumprimento dos requisitos previstos no
 inciso II deste parágrafo.
 (Incluído pela Lei nº 15.387, de
 2026)
+
+IV 
+(Vide Lei nº 15.522, de
+2026)
+Vigência
 
 § 2º A organização
 esportiva nacional que administra e regula o esporte certificará como

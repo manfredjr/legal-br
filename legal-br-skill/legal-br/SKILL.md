@@ -152,14 +152,17 @@ A biblioteca existe em duas formas:
 
 O markdown é derivado e passou por verificação automática de perda: contagem de artigos, parágrafos, revogações e notas de redação tem que bater com o original. Ainda assim, é conversão. Se as duas formas divergirem, vale o original.
 
-Norma que aparece em `fontes/` mas não em `fontes-md/` reprovou na verificação de propósito. Use o original.
+Norma que aparece em `fontes/` mas não em `fontes-md/` reprovou na verificação de propósito. Use o original. Exceção temporária: as dez normas incluídas em 22/12/2026 (arquivos 12 a 17 de `fontes/leis/` e a pasta `fontes/cfc/`) ainda não têm o markdown versionado, por causa da trava de texto do repositório, e não por reprovação. Leia o original delas.
 
 Ordem de consulta:
 
-1. `fontes/leis/` - Constituição, Código Civil, CDC, LGPD, Marco Civil da Internet, Lei de Software, Direitos Autorais, ECA, Lei Geral do Esporte, comércio eletrônico, assinaturas eletrônicas e ICP-Brasil.
+1. `fontes/leis/` - Constituição, Código Civil, CDC, LGPD, Marco Civil da Internet, Lei de Software, Direitos Autorais, ECA, Lei Geral do Esporte, comércio eletrônico, assinaturas eletrônicas e ICP-Brasil. Também CTN (Lei 5.172/1966), CLT (Decreto-Lei 5.452/1943), Lei do FGTS (8.036/1990), Lei 8.212/1991 (custeio da seguridade social), Lei 13.874/2019 (liberdade econômica) e Decreto 10.278/2020 (digitalização de documentos).
 2. `fontes/eca-digital/` - Lei 15.211/2025 (ECA Digital), Decreto 12.880/2026 e orientações da ANPD sobre aferição de idade.
 3. `fontes/anpd/` - guias da ANPD (legítimo interesse, cookies, agentes de tratamento e encarregado, segurança e ROPA para agentes de pequeno porte) e as Resoluções CD/ANPD nº 2/2022, 15/2024, 18/2024 e 19/2024.
-4. Fonte oficial online atual.
+4. `fontes/cfc/` - normas do Conselho Federal de Contabilidade: Resolução CFC nº 1.590/2020 (contrato de prestação de serviços contábeis) com a Resolução CFC nº 1.703/2023, que revogou o art. 11 dela, NBC PG 01 (Código de Ética Profissional do Contador) e ITG 2000 (R1) (escrituração contábil).
+5. Fonte oficial online atual.
+
+As normas tributárias, trabalhistas e contábeis estão na biblioteca para conferir citação, prazo e obrigação que aparecem em contrato ou documento de produto. Parecer nessas áreas continua na lista de escalonamento (tributação e relação trabalhista).
 
 O catálogo completo, com o link oficial de cada arquivo, está em [FONTES-OFICIAIS.md](FONTES-OFICIAIS.md) e em `fontes-oficiais.json`.
 

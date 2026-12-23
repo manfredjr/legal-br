@@ -28,11 +28,12 @@ LEGAL-BR/
       ATUALIZAR-FONTES.bat/.ps1
       VERIFICAR-FONTES.bat/.ps1
       VALIDAR-REVISAO.bat/.ps1    confere a mecanica de um documento revisado
-      fontes/                     biblioteca local (29 arquivos, ~11 MB)
-        leis/                     12 - Planalto
+      fontes/                     biblioteca local (39 arquivos, ~15 MB)
+        leis/                     18 - Planalto
         eca-digital/              4  - Lei 15.211/2025 e Decreto 12.880/2026
         anpd/                     13 - guias e resolucoes da ANPD
-      fontes-md/                  mesma biblioteca em markdown, ~3 MB
+        cfc/                      4  - resolucoes e normas do CFC
+      fontes-md/                  mesma biblioteca em markdown, ~4 MB
   testes/                         suite de regressao, 4 casos ficticios
 ```
 
@@ -307,10 +308,29 @@ Achado de bônus do teste 3: o gabarito original dizia que a cessão da cláusul
 
 `references/menores-imagem.md` reescrita: três camadas (capacidade civil, LGPD, ECA Digital), distinção criança x adolescente do art. 2º do ECA, e o alerta sobre o alcance da vedação de autodeclaração.
 
+### 2026-12-22 - Conferência das fontes e normas de contabilidade
+
+A última coleta era de 21/08/2026. O `VERIFICAR-FONTES` rodado contra ela acusou 10 normas com texto diferente e 4 páginas de listagem mudadas. Cada diferença foi lida no markdown convertido e ficou descrita no `FONTES-OFICIAIS.md`, que passou a ter a data da conferência em cada entrada:
+
+- seis mudaram de fato: Constituição (Emendas Constitucionais nº 140 a 143, de 2026), Código Civil (art. 206, § 6º, pela Lei nº 15.579/2026), CDC (art. 57, pela Medida Provisória nº 1.393/2026), ECA, Lei Geral do Esporte e ECA Digital (art. 36-A);
+- duas só mudaram no menu da página do gov.br: Resoluções CD/ANPD nº 2/2022 e 19/2024;
+- duas ficaram inacessíveis: o DOU passou a redirecionar os endereços das Resoluções CD/ANPD nº 15/2024 e 18/2024 para a página inicial da Imprensa Nacional, com HTTP 200 e sem marcador de erro.
+
+**O mesmo modo de falha de agosto.** Na primeira rodada, o atualizador gravou a página inicial da Imprensa Nacional por cima das duas resoluções e reportou sucesso: as duas caíram de cerca de 400 linhas de markdown para 118 iguais. A cópia de agosto foi restaurada e o `Test-Download` ganhou o `-ExigeArtigo`: página de norma que não traz "Art. 1" é recusada. As páginas de listagem ficam de fora da exigência. Na segunda rodada, as duas aparecem como INACESSÍVEL e a cópia boa fica.
+
+**Normas novas.** Entraram dez, com fonte oficial conferida em 22/12/2026: CTN, CLT, Lei do FGTS e Lei nº 8.212/1991 pelo texto compilado do Planalto; Lei nº 13.874/2019 e Decreto nº 10.278/2020 pelo texto da publicação, porque o Planalto não tem compilado deles (404); e, numa pasta nova `fontes/cfc/`, Resolução CFC nº 1.590/2020, NBC PG 01 e ITG 2000 (R1). A ficha do CFC registra a 1.590 como alterada, e a alteração é a Resolução CFC nº 1.703/2023, que revogou o art. 11; ela entrou junto. O `.gitignore` ganhou a exceção para `fontes/cfc/*.pdf`.
+
+Resultado final: 39 fontes, 37 em dia e 2 inacessíveis.
+
+O repositório também passou a ter os ganchos versionados em `.githooks/` (crédito de IA, linha de autoria, segredo, commit no main e envio ao GitHub). Ao clonar, ligue com `git config core.hooksPath .githooks`.
+
 ## Pendências conhecidas
 
 - [ ] **Marco Civil** ainda sem roteiro próprio de responsabilidade de provedor. A guarda de registros do art. 15 passou a ser exercitada nos testes 2 e 4, mas continua fora das `references/`.
 - [ ] **LGPD**: legítimo interesse, RIPD e ROPA sem roteiro próprio nas `references/`, embora os guias da ANPD estejam na biblioteca local.
 - [ ] **Acessibilidade digital** (LBI, Lei 13.146/2015) fora do escopo atual.
 - [ ] `SKILL.md` foi a 577 linhas com a regra de incidência e a seção dos dois erros. Duplica parte das `references/` e custa contexto em toda invocação. Enxugar movendo as listas longas ficou mais urgente, não menos.
+- [ ] **Resoluções CD/ANPD nº 15/2024 e 18/2024** sem endereço oficial que funcione desde 22/12/2026. Achar o novo caminho do DOU e trocar no catálogo.
+- [ ] **Resolução CD/ANPD nº 32/2026** (União Europeia como adequada para transferência internacional) saiu da página de regulamentações da ANPD entre 21/08 e 22/12/2026. Conferir se foi revogada ou só movida, e decidir se entra no catálogo junto com a Resolução CD/ANPD nº 30/2025 (mapa de temas prioritários), que segue vigente.
+- [ ] **Markdown das dez normas novas e `ULTIMA-ATUALIZACAO.txt`** fora do PR #1: a trava de texto global recusa a marca BOM que o PowerShell 5.1 grava e o texto literal das normas do CFC. Entram depois que a trava cobrir `legal-br-skill/legal-br/fontes-md/`. Vale também gravar sem BOM no atualizador e no conversor.
 - [ ] Nenhum teste da suíte foi executado às cegas por terceiro. Autor e corretor foram o mesmo agente, o que mede mecânica e não descoberta.

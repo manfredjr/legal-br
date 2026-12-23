@@ -15,3 +15,5 @@ legal-br-skill/legal-br/fontes-md/** text eol=lf
 *.md text eol=lf
 *.txt text eol=lf
 *.json text eol=lf
+# Ganchos rodam no sh: precisam de fim de linha LF em qualquer maquina.
+.githooks/* text eol=lf

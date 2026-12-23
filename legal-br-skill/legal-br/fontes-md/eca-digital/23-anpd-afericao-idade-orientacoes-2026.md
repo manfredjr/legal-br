@@ -55,6 +55,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -62,7 +63,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -94,7 +95,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco

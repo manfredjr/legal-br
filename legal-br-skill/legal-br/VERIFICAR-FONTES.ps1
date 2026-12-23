@@ -62,7 +62,8 @@ foreach ($fonte in $catalogo) {
     try {
         Invoke-WebRequest -Uri $fonte.url -OutFile $temp -Headers $headers -UseBasicParsing -MaximumRedirection 10 -ErrorAction Stop
 
-        $problema = Test-Download -Caminho $temp -Nome $fonte.arquivo
+        $ehNorma  = ($fonte.arquivo -match '\.html$') -and ($fonte.prioridade -notlike '*dinamica')
+        $problema = Test-Download -Caminho $temp -Nome $fonte.arquivo -ExigeArtigo:$ehNorma
         if ($problema) {
             $situacao = 'INACESSIVEL'
             $detalhe  = $problema

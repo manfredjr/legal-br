@@ -14,7 +14,8 @@ Eca Digital
 
 Eca Digital
 Esta página dedica-se ao repasse de informações relativas ao Eca Digital.
-Publicada em 01/06/2026. Última atualização: 10/06/2026.
+Publicado em 20/03/2026 07:51Modificado em 18/12/2026 16:36Compartilhe :
+
 Versão em portuguêsEnglish version
 
 ECA Digital
@@ -28,12 +29,12 @@ Aferição de Idade
 A Agência Nacional de Proteção de Dados (ANPD) apresenta, abaixo, as orientações preliminares para a adoção de mecanismos confiáveis de aferição de idade por fornecedores de produtos e serviços de tecnologia da informação direcionados a crianças e adolescentes, ou de acesso provável por esse público. A medida integra os esforços da Agência para assegurar que o ambiente digital seja mais seguro para crianças e adolescentes.
 As orientações apresentam parâmetros iniciais para a implementação dos mecanismos previstos na Lei nº 15.211/2025 (ECA Digital) e em vigor desde o dia 17 de março, bem como no Decreto nº 12.880, de 18 de março de 2026, conferindo previsibilidade e segurança jurídica aos agentes regulados neste momento inicial de entrada em vigor da nova legislação.
 Ao mesmo tempo, buscam garantir que a implementação desses mecanismos ocorra de forma compatível com os direitos à privacidade e à proteção dos dados pessoais de crianças e adolescentes. O documento reflete a posição institucional da ANPD e servirá de referência para as atividades de monitoramento da Agência até a publicação de orientações definitivas, após consulta à sociedade.
-O guia recebeu uma proposta de atualização pela ANPD e foi submetido à Tomada de Subsídios. As contribuições estão sendo consolidadas.
-Saiba mais clicando nas publicações abaixo:
+O guia recebeu uma proposta de atualização pela ANPD e foi submetido à Tomada de Subsídios. As contribuições foram consolidadas e o guia final foi publicado em dezembro de 2026.
+Saiba mais clicando na publicação abaixo:
 
-Orientações preliminares (março 2026)
-
-Proposta Preliminar, em fase de atualização pós-Tomada de Subsídios, de Guia Orientativo (maio 2026)
+GUIA ORIENTATIVO
+Mecanismos de aferição de idade
+(dezembro 2026)
 
 PARTICIPAÇÃO SOCIAL
 A ANPD reconhece a importância da participação social como ferramenta essencial da democratização do processo regulatório e para promoção de transparência, efetividade e legitimidade de suas decisões. Considerando a complexidade dos temas tratados e, até o momento, já promoveu as seguintes ações de relacionadas ao tema:
@@ -45,11 +46,18 @@ Saiba mais clicando na publicação abaixo:
 
 outros materiais sobre o ECA Digital
 
-Radar Tecnológico: Mecanismos de Aferição de Idade
+Radar Tecnológico
+Mecanismos de
+Aferição de Idade
+PTIN
 
-Technology Radar: Age Assurance Mechanisms
+Guia Orientativo
+Fornecedores de produtos ou serviços de tecnologia da informação
+PTIN
 
-Digital Statute of the Child and Adolescent
+Publicação
+Digital Statute of the
+Child and Adolescent
 
 Cronograma - Etapas de implantação para soluções de aferição de idade
 No âmbito da fiscalização, a ANPD iniciou o monitoramento da adequação de fornecedores de produtos e serviços digitais ainda em 2025 e poderá ampliar essa ação no decorrer dos próximos meses. O cronograma a seguir apresenta as etapas de implantação para soluções de aferição de idade.
@@ -93,15 +101,16 @@ Objetivo
 Atualizações
 
 Publicação de Orientações e parâmetros normativos sobre mecanismos de aferição de idade e divulgação das prioridades de monitoramento da etapa II;
-A partir de agosto/2026
+Dezembro/2026
 Detalhar os princípios previstos no Decreto e orientar os agentes regulados quanto a sua interpretação e aplicação, por meio de regulamento ou Guia, conforme previsto na Agenda Regulatória da ANPD.
-A versão atualizada do Guia Orientativo “Mecanismos de Aferição de Idade” foi submetida à Tomada de Subsídios. As contribuições podem ser realizadas por meio da plataforma Brasil Participativo até 09 de julho.
+A versão final do Guia Orientativo Mecanismos de Aferição de Idade foi publicada em dezembro/2026, conjuntamente com a atualização do período de adaptação.
 
-Para mais informações, acesse o Processo nº 00261.003182/2026-47.
+Para mais informações, acesse o Processo nº 00261.003182/2026-47
 
 Período de adaptação e monitoramento de implantação de soluções de aferição de idade
-Agosto - novembro/2026
+Dezembro/2026 - Março/2027 (atualizado)
 Conferir prazo de transição para que os regulados possam se adaptar às determinações da ANPD e acompanhar e avaliar a implementação de soluções de verificação de idade.
+O período de atualização foi atualizado por Despacho Decisório do Conselho Diretor, quando da aprovação da versão final do Guia Orientativo Mecanismos de Aferição de Idade.
 
 Atualização dos Regulamentos de Fiscalização e Aplicação de Sanções Administrativas
 A partir de novembro/2026
@@ -113,8 +122,12 @@ Objetivo
 Atualizações
 
 Ações de fiscalização, conforme previsto no Mapa de Temas Prioritários
-A partir de janeiro/2027
+A partir de 18 de março/2027
 Assegurar a efetiva adequação dos agentes regulados às disposições do ECA Digital, especialmente quanto às obrigações relativas à aferição de idade, observadas as disposições previstas no Decreto e as orientações e atos normativos da ANPD.
+
+Relatórios de Transparência
+A Superintendência de Regulação da ANPD analisou os 19 relatórios de transparência enviados pelos provedores de aplicações de internet, conforme o art. 31 do ECA Digital. A análise não avaliou a conformidade das empresas com o ECA Digital. O objetivo foi identificar padrões, desafios e boas práticas na proteção de crianças e adolescentes no ambiente digital. Na página, você encontra o relatório de análise, o painel de dados e o processo público com os relatórios enviados.
+Acesse a página
 
 Planejamento de adequação da regulamentação da ANPD
 Após a publicação do Decreto nº 12.881/2026, que definiu a nova estrutura da Agência, a ANPD apresenta seu plano de adequação às regras da Lei nº 15.352/2026. O documento detalha à sociedade o cronograma das reformas internas, que estão baseadas em três pilares essenciais: Estrutura Organizacional, Regimento Interno e Processo de Regulamentação.
@@ -142,6 +155,7 @@ Assuntos Internacionais
 Projetos/Ações/Iniciativas
 Eca Digital
 Marco Civil da Internet
+Relatórios de Transparência
 
 Acesso à Informação
 Acesso à Informação
@@ -149,7 +163,7 @@ Acesso à Informação
 Institucional
 Ações e Programas
 Participação Social
-Auditoria
+Auditorias
 Convênios e Transferências
 Receitas e Despesas
 Licitações e Contratos
@@ -181,7 +195,7 @@ Agente de Tratamento
 Peticionamento Eletrônico ANPD
 Ouvidoria
 Encarregado de Dados na ANPD
-Imprensa e Comunicação
+Assessoria de Comunicação
 Fornecedores
 Trabalhe Conosco
 Fale Conosco

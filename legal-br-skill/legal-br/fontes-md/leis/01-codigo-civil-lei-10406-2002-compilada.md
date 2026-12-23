@@ -2364,6 +2364,17 @@ serviços, da cessação dos respectivos contratos ou mandato;
 
 III - a pretensão do vencedor para haver do vencido o que despendeu em juízo.
 
+§ 6º
+Em 20 (vinte) anos, a pretensão de reparação civil de crianças e
+adolescentes vítimas de crimes contra a dignidade sexual previstos no
+Decreto-Lei nº 2.848, de 7 de
+dezembro de 1940 (Código Penal), na Lei nº 8.069,
+de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), ou em
+legislação especial, contado o prazo prescricional a partir da data em que a
+vítima completar 18 (dezoito) anos.
+(Incluído pela Lei nº
+15.579, de 2026)
+
 ### Art. 206-A
 
 . A prescrição intercorrente observará o mesmo prazo de
